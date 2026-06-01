@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cantina Nuevo Amanecer - Los Reyes del Despecho</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <div class="contenedor-reproductor-premium">
+        <div class="info-reproductor-fondo">
+            <span class="nota-musical">🎵</span>
+            <marquee behavior="scroll" direction="left" scrollamount="3">Sonando de fondo: Dos Razones - Jhon Alex Castaño</marquee>
+        </div>
+        <audio controls class="musica-ambiente" id="audio-fondo">
+            <source src="songs\Dos Razones - Jhon Alex Castaño l Letra.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <header class="barra-superior">
+        <div class="logo-cantina">
+            <img src="imgs\LOGO.png" alt="Logo Cantina" class="icono-animado logo-imagen">
+            <div class="texto-logo">
+              <h1>Nuevo Amanecer</h1>
+              <p>La Cantina N°1 de Cali</p>
+             </div>
+        </div>
+        <nav class="menu-navegacion">
+            <a href="#inicio">Inicio</a>
+            <a href="#artistas">Reproductor en vivo</a>
+            <a href="#Estanteria">La Estantería</a>
+            <a href="#programar">Pedir Cantazo</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero-section">
+        <div class="capa-oscura-azul"></div>
+        <div class="contenido-hero">
+            <h2 id="letrero-neon" class="neon-azul-animado">TEMPLO DEL SENTIMIENTO</h2>
+            <p class="subtitulo-azul">"Donde el despecho se ahoga y el día vuelve a nacer"</p>
+            
+            <div class="zona-interactiva" id="caja-interactiva">
+                <span class="estado-barra">⚡ Barra Libre de Despecho Activa ⚡</span>
+            </div>
+
+            <div>
+                <a href="#artistas" class="boton-neon-azul">Pedir una Fría y Escuchar</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="artistas" class="seccion-general">
+        <h2 class="titulo-seccion">🎶 Los Temazos de los Grandes</h2>
+        <p class="subtitulo-seccion">Sube el volumen y reprodúcelos directamente desde YouTube</p>
+
+        <div class="contenedor-artistas">
+            
+            <div class="tarjeta-artista" id="tarjeta-dinamica">
+                <div class="badge-genero vallenato" id="genero-dinamico">Puro Vallenato</div>
+                <div class="info-artista">
+                    <h3 id="nombre-artista-dinamico">El Binomio de Oro</h3>
+                    <p id="descripcion-artista-dinamica">La universidad del vallenato para recordar los mejores tiempos.</p>
+                </div>
+                <div class="video-contenedor">
+                    <iframe id="reproductor-principal" src="videos\Distintos Destinos, Binomio de Oro de América - Video Letra.mp4" title="El Binomio de Oro" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <div class="tarjeta-artista">
+                <div class="badge-genero popular">Popular / Despecho</div>
+                <div class="info-artista">
+                    <h3>Jhonny Rivera</h3>
+                    <p>El rey del pueblo para cantar con el alma herida.</p>
+                </div>
+                <div class="video-contenedor">
+                    <iframe src="videos\El Intenso - Jhonny Rivera (Video Oficial).mp4" title="Jhonny Rivera" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <div class="tarjeta-artista">
+                <div class="badge-genero clasico">Clásico de Cantina</div>
+                <div class="info-artista">
+                    <h3>Alci Acosta</h3>
+                    <p>El piano y la voz que no pueden faltar a las 2:00 AM.</p>
+                </div>
+                <div class="video-contenedor">
+                    <iframe src="videos\La Copa Rota, Alci Acosta - Video Oficial.mp4" title="Alci Acosta" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <div class="tarjeta-artista">
+                <div class="badge-genero popular">Popular / Despecho</div>
+                <div class="info-artista">
+                    <h3>Yeison Jiménez</h3>
+                    <p>Cantando "Vete" para los que pagan con desprecio un gran amor.</p>
+                </div>
+                <div class="video-contenedor">
+                    <iframe src="videos\Yeison Jiménez _ Vete (Video Oficial).mp4" title="Yeison Jiménez" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <div class="tarjeta-artista">
+                <div class="badge-genero popular">Puro Despecho</div>
+                <div class="info-artista">
+                    <h3>Luis Alberto Posada</h3>
+                    <p>El maestro del despecho interpretando su himno "Tu Amigo Secreto".</p>
+                </div>
+                <div class="video-contenedor">
+                    <iframe src="videos\Luis Alberto Posada - Cierra Los Ojos (Video Oficial).mp4" title="Luis Alberto Posada" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <div class="tarjeta-artista">
+                <div class="badge-genero clasico">Cantina Ecuatoriana</div>
+                <div class="info-artista">
+                    <h3>Segundo Rosero</h3>
+                    <p>El dolor hecho canción con el clásico "El Teléfono".</p>
+                </div>
+                <div class="video-contenedor">
+                    <iframe src="videos\Segundo Rosero - El Teléfono (Video Oficial) _ Rockola.mp4" title="Segundo Rosero" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="Estanteria" class="seccion-general fondo-alterno">
+        <h2 class="titulo-seccion">🍾 La Estantería Premium</h2>
+        <p class="subtitulo-seccion">Para pasar el trago amargo del adiós</p>
+
+        <div class="estanteria-grid">
+            <div class="botella-card">
+                <img src="imgs\aguardientetapaazul.jpg" alt="Aguardiente">
+                <h4>Aguardiente del Valle</h4>
+                <p>El papá de los tragos en Cali. Se toma bien frío.</p>
+                <span class="precio">$80.000 / Botella</span>
+            </div>
+            <div class="botella-card">
+                <img src="imgs\CARTA-DE-ORO-HOME-775X1100.png" alt="Ron">
+                <h4>Ron Viejo de Caldas</h4>
+                <p>Para los que prefieren algo más espeso y caluroso.</p>
+                <span class="precio">$90.000 / Botella</span>
+            </div>
+            <div class="botella-card">
+                <img src="imgs\amarillop.jpg" alt="Cerveza">
+                <h4>Aguardiente Amarillo</h4>
+                <p>En honor a la tierra de Yeison Jiménez</p>
+                <span class="precio">$85.000 / Botella</span>
+            </div>
+            <div class="botella-card">
+                <img src="imgs\buchanans.jpg" alt="Tequila">
+                <h4>Buchanan's Deluxe</h4>
+                <p>Bebe lo más premium.</p>
+                <span class="precio">$120.000 / Botella</span>
+            </div>
+            <div class="botella-card">
+                <img src="imgs\corona.jpg" alt="Whisky">
+                <h4>Corona</h4>
+                <p>Para calentar motores.</p>
+                <span class="precio">$7.000 / Unidad</span>
+            </div>
+            <div class="botella-card">
+                <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=300" alt="Cóctel">
+                <h4>Cóctel Veneno de Amor</h4>
+                <p>Mezcla secreta de la casa con ginebra y frutos rojos amargos.</p>
+                <span class="precio">$32.000 / Copa</span>
+            </div>
+            <div class="botella-card">
+                <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?q=80&w=300" alt="Shot">
+                <h4>Shot Destapa Corazones</h4>
+                <p>Llamarada pura de vodka destilado para quemar los recuerdos.</p>
+                <span class="precio">$12.000 / Trago</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="programar" class="seccion-general">
+        <div class="tarjeta-formulario">
+            <h2>🎙️ Pon tu "Cantazo" en los altavoces</h2>
+            <p>Escribe libremente qué canción quieres escuchar y la mesa desde donde la pides.</p>
+            
+            <form action="#" method="POST" onsubmit="procesarCantazoLibre(); return false;">
+                <div class="grupo-campo">
+                    <label for="nombre">Tu Nombre / Apodo o Mesa:</label>
+                    <input type="text" id="nombre" placeholder="Ej. El despechado de la mesa 4" required>
+                </div>
+                <div class="grupo-campo">
+                    <label for="cancion">Canción y Artista:</label>
+                    <input type="text" id="cancion" placeholder="Ej. El precio de tu orgullo - Luis Alberto Posada" required>
+                </div>
+                <button type="submit" class="boton-enviar">Programar Cantazo 🎵</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="pie-pagina">
+        <p>🔵 Cantina Nuevo Amanecer &copy; 2026 - Diseñado con puro estilo profesional.</p>
+        <p>Cali, Valle del Cauca - Prohibido el expendio de bebidas embriagantes a menores de edad.</p>
+    </footer>
+
+    <script>
+        const letrero = document.getElementById('letrero-neon');
+        const cajaEstilo = document.getElementById('caja-interactiva');
+
+        letrero.addEventListener('mouseenter', () => {
+            letrero.style.animation = 'parpadeoCorto 0.15s infinite alternate';
+        });
+        letrero.addEventListener('mouseleave', () => {
+            letrero.style.animation = 'neonFluido 3s infinite ease-in-out';
+        });
+
+        cajaEstilo.addEventListener('click', () => {
+            const mensajes = [
+                "🔥 ¡Subiéndole el volumen al vallenato!",
+                "🍻 El cantinero está limpiando tu mesa...",
+                "💙 ¡Hoy se bebe sabroso en Cali!",
+                "🎙️ Pronto sonará este temazo"
+            ];
+            const mensajeAleatorio = mensajes[Math.floor(Math.random() * mensajes.length)];
+            cajaEstilo.innerHTML = `<span class="estado-barra">${mensajeAleatorio}</span>`;
+        });
+
+        // PROCESADOR DE FORMULARIO LIBRE
+        function procesarCantazoLibre() {
+            const usuario = document.getElementById('nombre').value;
+            const cancionIngresada = document.getElementById('cancion').value;
+            
+            const iframe = document.getElementById('reproductor-principal');
+            const tituloArtista = document.getElementById('nombre-artista-dinamico');
+            const descArtista = document.getElementById('descripcion-artista-dinamica');
+            const badge = document.getElementById('genero-dinamico');
+
+            const busquedaClean = cancionIngresada.toLowerCase();
+
+            let idVideo = "g2fUco6Eovw"; 
+            let artistaDetectado = "Éxito Solicitado";
+            let descNueva = `Repitiendo el clásico pedido de la casa de forma digital.`;
+            let genero = "vallenato";
+
+            if (busquedaClean.includes("precio") || busquedaClean.includes("posada")) {
+                idVideo = "l9S66v9bU_s";
+                artistaDetectado = "Luis Alberto Posada";
+                descNueva = "El clásico de clásicos: El Precio de Tu Orgullo.";
+                genero = "popular";
+            } else if (busquedaClean.includes("aventurero") || busquedaClean.includes("yeison")) {
+                idVideo = "fVfX9Y_0-Y8";
+                artistaDetectado = "Yeison Jiménez";
+                descNueva = "Para brindar por las que pagan mal: Aventurero.";
+                genero = "popular";
+            } else if (busquedaClean.includes("copa rota") || busquedaClean.includes("alci")) {
+                idVideo = "R_8VwA6gZco";
+                artistaDetectado = "Alci Acosta";
+                descNueva = "La copa rota que se llena con lágrimas a las 2:00 AM.";
+                genero = "clasico";
+            } else if (busquedaClean.includes("las locuras") || busquedaClean.includes("silvestre")) {
+                idVideo = "SshM_67C7D0";
+                artistaDetectado = "Silvestre Dangond";
+                descNueva = "Puro silvestrismo para prender el ambiente de la cantina.";
+                genero = "vallenato";
+            } else if (busquedaClean.includes("materialista")) {
+                idVideo = "X9m8G0rK7W4";
+                artistaDetectado = "Silvestre Dangond";
+                descNueva = "Pa' los que cambian amor por plata: ¡Materialista!.";
+                genero = "vallenato";
+            } else if (busquedaClean.includes("no me dejes")) {
+                idVideo = "xWpB7B1eK1M";
+                artistaDetectado = "Alci Acosta";
+                descNueva = "Para los dolores profundos del alma: ¡No me dejes solo!.";
+                genero = "clasico";
+            } else {
+                artistaDetectado = cancionIngresada;
+                descNueva = "Tema libre programado de forma manual en la barra.";
+                genero = "popular";
+            }
+
+            iframe.src = `https://www.youtube.com/embed/${idVideo}?autoplay=1`;
+            tituloArtista.innerText = artistaDetectado;
+            descArtista.innerText = `${descNueva} (Pedido por: ${usuario})`;
+            
+            badge.className = `badge-genero ${genero}`;
+            badge.innerText = genero === 'vallenato' ? 'Puro Vallenato' : (genero === 'popular' ? 'Puro Despecho' : 'Clásico de Cantina');
+
+            alert(`🎙️ ¡Cantazo enviado! Procesando canción de: ${usuario}`);
+            document.getElementById('artistas').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
